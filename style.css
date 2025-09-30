@@ -3,3 +3,81 @@
     margin: 0;
     box-sizing: border-box;
 }
+#id{
+    width: 1000px;
+    height: 2000px;
+}
+.nav{
+    width: 1000px;
+    height: 50px;
+    position: fixed;
+    margin-left: 100px;
+    text-align: center;
+}
+ul{
+    color: gray;
+    display: flex;
+    gap: 50px;
+    list-style-type: none;
+    position: absolute;
+    top: 14px;
+    left: 400px;
+    cursor: pointer;
+}
+li {
+    position: relative;
+    display: inline-block;
+  }
+  
+  li:hover {
+    background-color: white;
+    color: black;
+    transform: scale(1.05);
+    cursor: pointer;
+  }
+  
+  li::after {
+    content: "";
+    position: absolute;
+    top: 20px;
+    left: 3px;
+    bottom: 5px;
+    width: 80%;
+    height: 3px;
+    background: #0047ff;
+    border-radius: 2px;
+    transform: scaleX(0);
+    transform-origin: left; 
+    transition: transform 0.4s ease, transform-origin 0s 0.4s; 
+  }
+  
+  li:hover::after {
+    transform: scaleX(1);
+    transform-origin: right; 
+    transition: transform 0.4s ease;
+  }
+  
+  
+img{
+    width: 199.4798126220703;
+    height: 39.2152214050293;
+    position: absolute;
+    top: 2px;
+    left: 80px;
+}
+button{
+    width: 150px;
+    height: 40px;
+    background-color:#FF7143;
+    border: #FF7143;
+    color: white;
+    border-radius: 7px ;
+    position: absolute;
+    top: 12px;
+    left: 900px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: darkorange;
+    transform: scale(1.05); 
+}
